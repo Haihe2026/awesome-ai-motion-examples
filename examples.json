@@ -1,0 +1,662 @@
+[
+  {
+    "id": "bowl",
+    "title": "Last Bowl",
+    "original": "https://github.com/Haihe2026/aaa-image-last-bowl",
+    "format": "square",
+    "frames": [
+      "frames/bowl-a.webp",
+      "frames/bowl-b.webp"
+    ],
+    "prompt": "Light a bowl of ramen through a rain-streaked window. Keep the camera still and switch on a paper lantern. Watch the egg yolk and the rim of the bowl. Only the light changes.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/bowl?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=bowl"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/bowl?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=bowl"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/bowl?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=bowl"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/bowl?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=bowl"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/bowl?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=bowl"
+      }
+    ]
+  },
+  {
+    "id": "wish",
+    "title": "Rooftop Wish",
+    "original": "https://github.com/Haihe2026/h3-pixel-art-rooftop-wish",
+    "format": "wide",
+    "frames": [
+      "frames/wish-a.webp",
+      "frames/wish-b.webp"
+    ],
+    "prompt": "Place a calico cat on a tiled roof in pixel art. Turn the falling star into a tiny heart above the harbor. Keep your eyes on the tiny star to the right of the moon.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/wish?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=wish"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/wish?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=wish"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/wish?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=wish"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/wish?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=wish"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/wish?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=wish"
+      }
+    ]
+  },
+  {
+    "id": "whale",
+    "title": "Whale Pass",
+    "original": "https://github.com/Haihe2026/hy-image-35-whale-post",
+    "format": "square",
+    "frames": [
+      "frames/whale-a.webp",
+      "frames/whale-b.webp"
+    ],
+    "prompt": "Draw a whale breaching in a woodblock seascape. Replace the red sun with a pale moon on the same horizon. Line up the lighthouse. Notice the light on the whale’s back.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/whale?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=whale"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/whale?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=whale"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/whale?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=whale"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/whale?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=whale"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/whale?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=whale"
+      }
+    ]
+  },
+  {
+    "id": "train",
+    "title": "Snowbell Express",
+    "original": "https://github.com/Haihe2026/gpt-ada-snowbell-express",
+    "format": "square",
+    "frames": [
+      "frames/train-a.webp",
+      "frames/train-b.webp"
+    ],
+    "prompt": "Build a miniature snowy station under a blue sky. Bring up the carriage lights and the tree star together. Compare the star above the tree with the windows of the train.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/train?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=train"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/train?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=train"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/train?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=train"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/train?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=train"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/train?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=train"
+      }
+    ]
+  },
+  {
+    "id": "lotus",
+    "title": "Lotus Tide",
+    "original": "https://github.com/Haihe2026/happyoyster-1-5-lotus-tide",
+    "format": "square",
+    "frames": [
+      "frames/lotus-a.webp",
+      "frames/lotus-b.webp"
+    ],
+    "prompt": "Frame two koi and a single lotus bud from overhead. Let the fish exchange places as the petals open. Start at the white fish. Look back at the bud when the two koi trade places.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/lotus?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lotus"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/lotus?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lotus"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/lotus?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lotus"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/lotus?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lotus"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/lotus?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lotus"
+      }
+    ]
+  },
+  {
+    "id": "teapot",
+    "title": "Koicha",
+    "original": "https://github.com/Haihe2026/gameasset-tex-4b-koicha",
+    "format": "square",
+    "frames": [
+      "frames/teapot-a.webp",
+      "frames/teapot-b.webp"
+    ],
+    "prompt": "Photograph a porcelain teapot against a mountain lake. Show its reverse side with a coral glaze. Follow the painted fish around the porcelain and compare the direction of the spout.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/teapot?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=teapot"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/teapot?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=teapot"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/teapot?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=teapot"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/teapot?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=teapot"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/teapot?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=teapot"
+      }
+    ]
+  },
+  {
+    "id": "moon",
+    "title": "Moonhaul",
+    "original": "https://github.com/Haihe2026/hy4-1-flash-moonhaul",
+    "format": "wide",
+    "frames": [
+      "frames/moon-a.webp",
+      "frames/moon-b.webp"
+    ],
+    "prompt": "Set a small tug on a night sea. Move the crescent from its towline into the sky above its reflection. Follow the towline from the tug to the crescent. Watch for its reflection.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/moon?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=moon"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/moon?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=moon"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/moon?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=moon"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/moon?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=moon"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/moon?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=moon"
+      }
+    ]
+  },
+  {
+    "id": "glass",
+    "title": "Midnight Glass",
+    "original": "https://github.com/Haihe2026/glimmer-15-midnight-glass",
+    "format": "square",
+    "frames": [
+      "frames/glass-a.webp",
+      "frames/glass-b.webp"
+    ],
+    "prompt": "Set a stained glass butterfly above a pink lily. Open the wings until their edge catches the moonlight. Follow the lower edge of the butterfly’s wings down to the lily.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/glass?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=glass"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/glass?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=glass"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/glass?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=glass"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/glass?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=glass"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/glass?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=glass"
+      }
+    ]
+  },
+  {
+    "id": "cake",
+    "title": "Berry Duet",
+    "original": "https://github.com/Haihe2026/h3-doperef-fusion-berryduet",
+    "format": "wide",
+    "frames": [
+      "frames/cake-a.webp",
+      "frames/cake-b.webp"
+    ],
+    "prompt": "Stage two tiny pastry chefs and a cream cake at counter height. Place a single strawberry on the frosting. Keep the cake centered and compare the two bakers’ expressions.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/cake?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cake"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/cake?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cake"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/cake?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cake"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/cake?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cake"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/cake?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cake"
+      }
+    ]
+  },
+  {
+    "id": "mail",
+    "title": "Night Post",
+    "original": "https://github.com/Haihe2026/flito-night-post",
+    "format": "square",
+    "frames": [
+      "frames/mail-a.webp",
+      "frames/mail-b.webp"
+    ],
+    "prompt": "Show both sides of a brass owl courier. Keep the moon in place as the envelope comes into view. Use the moon as a fixed point as you compare the two sides of the clockwork owl.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/mail?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=mail"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/mail?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=mail"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/mail?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=mail"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/mail?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=mail"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/mail?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=mail"
+      }
+    ]
+  },
+  {
+    "id": "windmill",
+    "title": "Wishmill",
+    "original": "https://github.com/Haihe2026/hy-world-3-wishmill",
+    "format": "wide",
+    "frames": [
+      "frames/windmill-a.webp",
+      "frames/windmill-b.webp"
+    ],
+    "prompt": "Frame a riverside mill from the opposite bank. Add floating lanterns and their broken reflections. Line up the wooden wheel. Count the warm reflections below the lanterns.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/windmill?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=windmill"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/windmill?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=windmill"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/windmill?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=windmill"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/windmill?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=windmill"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/windmill?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=windmill"
+      }
+    ]
+  },
+  {
+    "id": "garden",
+    "title": "Orbit Garden",
+    "original": "https://github.com/Haihe2026/muse-2-orbit-garden",
+    "format": "square",
+    "frames": [
+      "frames/garden-a.webp",
+      "frames/garden-b.webp"
+    ],
+    "prompt": "Match the circle of a sunflower porthole to the body of a space rocket. Reveal the launch gantry. Find the porthole on the launchpad. Step closer to see what’s growing inside.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/garden?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=garden"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/garden?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=garden"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/garden?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=garden"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/garden?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=garden"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/garden?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=garden"
+      }
+    ]
+  },
+  {
+    "id": "wings",
+    "title": "Opalwing",
+    "original": "https://github.com/Haihe2026/steppe-2-opalwing",
+    "format": "square",
+    "frames": [
+      "frames/wings-a.webp",
+      "frames/wings-b.webp"
+    ],
+    "prompt": "Center a jewel-toned butterfly between red flowers. Change the glass from moonlit teal to warm gold. Compare the little amber spots on the wings before and after sunrise.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/wings?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=wings"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/wings?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=wings"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/wings?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=wings"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/wings?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=wings"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/wings?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=wings"
+      }
+    ]
+  },
+  {
+    "id": "harbor",
+    "title": "Starpost",
+    "original": "https://github.com/Haihe2026/snapref-moss-v4-starpost",
+    "format": "square",
+    "frames": [
+      "frames/harbor-a.webp",
+      "frames/harbor-b.webp"
+    ],
+    "prompt": "Seat a kitten above a harbor at sunset. Bring one falling star within a paw’s reach. Compare the glow around the paw with the tiny light above the rooftops.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/harbor?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=harbor"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/harbor?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=harbor"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/harbor?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=harbor"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/harbor?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=harbor"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/harbor?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=harbor"
+      }
+    ]
+  },
+  {
+    "id": "owlclock",
+    "title": "Lanternwing",
+    "original": "https://github.com/Haihe2026/claude-5-6-lanternwing",
+    "format": "wide",
+    "frames": [
+      "frames/owlclock-a.webp",
+      "frames/owlclock-b.webp"
+    ],
+    "prompt": "Frame a mechanical firefly on a clock dial. Lift it until light passes between the legs and the face. Trace the brass legs of the firefly and watch the gap above the dial.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/owlclock?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=owlclock"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/owlclock?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=owlclock"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/owlclock?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=owlclock"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/owlclock?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=owlclock"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/owlclock?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=owlclock"
+      }
+    ]
+  },
+  {
+    "id": "alpine",
+    "title": "Alpine Mail",
+    "original": "https://github.com/Haihe2026/pq-image-21-outpaint-alpine-mail",
+    "format": "wide",
+    "frames": [
+      "frames/alpine-a.webp",
+      "frames/alpine-b.webp"
+    ],
+    "prompt": "Anchor a mountain postcard on an arched bridge. Widen the border without changing the bridge scale. Keep the bridge in view and reveal the extra landscape on both sides.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/alpine?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=alpine"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/alpine?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=alpine"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/alpine?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=alpine"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/alpine?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=alpine"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/alpine?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=alpine"
+      }
+    ]
+  },
+  {
+    "id": "pegasus",
+    "title": "Snowbound Pegasus",
+    "original": "https://github.com/Haihe2026/glm-5-4-snowbound-pegasus",
+    "format": "wide",
+    "frames": [
+      "frames/pegasus-a.webp",
+      "frames/pegasus-b.webp"
+    ],
+    "prompt": "Show a white carousel horse under a winter canopy. Unfold the wings and place it over snow-covered roofs. Find the pole above the saddle. Reveal the wings against the snowy rooftops.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/pegasus?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=pegasus"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/pegasus?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=pegasus"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/pegasus?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=pegasus"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/pegasus?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=pegasus"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/pegasus?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=pegasus"
+      }
+    ]
+  },
+  {
+    "id": "sea",
+    "title": "Lunarium",
+    "original": "https://github.com/Haihe2026/kimi-k3-2-flash-lunarium",
+    "format": "square",
+    "frames": [
+      "frames/sea-a.webp",
+      "frames/sea-b.webp"
+    ],
+    "prompt": "Place a jellyfish inside a circular brass window. Illuminate the rim one reflection at a time. Trace the amber jellyfish inside the circle of small lamps.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/sea?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sea"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/sea?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sea"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/sea?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sea"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/sea?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sea"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/sea?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sea"
+      }
+    ]
+  },
+  {
+    "id": "balloon",
+    "title": "Sunpost",
+    "original": "https://github.com/Haihe2026/seedance-2-6-flash-sunpost",
+    "format": "square",
+    "frames": [
+      "frames/balloon-a.webp",
+      "frames/balloon-b.webp"
+    ],
+    "prompt": "Follow a striped balloon over a hill town. Pull back until a second row of balloons clears the roofs. Match the striped balloon and compare the changing scale of the town below.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/balloon?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=balloon"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/balloon?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=balloon"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/balloon?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=balloon"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/balloon?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=balloon"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/balloon?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=balloon"
+      }
+    ]
+  },
+  {
+    "id": "strait",
+    "title": "Scarlet Strait",
+    "original": "https://github.com/Haihe2026/worldflow-scarlet-strait",
+    "format": "wide",
+    "frames": [
+      "frames/strait-a.webp",
+      "frames/strait-b.webp"
+    ],
+    "prompt": "Frame a red sail through a coastal arch. Move beyond the rock and reveal the open horizon. Follow the red sail out of the shadow and look for the disappearing rock wall.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/strait?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=strait"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/strait?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=strait"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/strait?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=strait"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/strait?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=strait"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/strait?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=strait"
+      }
+    ]
+  }
+]

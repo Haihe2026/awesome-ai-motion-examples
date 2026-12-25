@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motion studies · Teruns</title>
+<style>
+body{max-width:680px;margin:4vh auto;padding:0 15px;background:#faf8ef;color:#153c33;font:16px/1.55 system-ui}h1{font:2.5em Georgia;margin:10px 0 18px}canvas{max-height:54vh;width:100%;object-fit:contain;background:#102924;border-radius:15px;display:block;margin:18px 0}button,select,input{font:inherit;color:inherit;accent-color:#125347;max-width:100%}select,button{padding:.5em;border-radius:8px;background:#fff;border:1px solid #96b1a5;margin-bottom:6px}button{background:#164b3d;color:white;cursor:pointer}input[type=range]{width:100%}a{color:inherit}
+</style>
+<body><small>TERUNS / OFFLINE</small><h1>Two frames, five transitions</h1>
+<select id="scene" aria-label="Scene"></select>
+<select id="mode" aria-label="Transition"><option value="wipe">Slider</option><option value="fade">Dissolve</option><option value="slide">Push</option><option value="slats">Blinds</option><option value="diagonal">Diagonal</option></select>
+<button id="play">Play 8s</button>
+<canvas id="preview" width="720" height="720"></canvas>
+<input id="scrub" aria-label="Progress" type="range" value="50">
+<p><label>Try two photos <input type="file" accept="image/png,image/jpeg,image/webp" multiple id="mine"></label></p>
+<p id="status" role="status"></p>
+<a href="https://teruns.com/playground?utm_source=github&amp;utm_medium=offline">Open the online editor for export ↗</a>
+<script>
+// Two still images, one normalized progress value. The same draw call powers PNG and video.
+const ease=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)}
+function render(canvas,state,images,t,short,still){
+ const h=short,w=state.format==='wide'?Math.round(h*16/9):h
+ if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+ const g=canvas.getContext('2d',{alpha:false})
+ const [a,b]=images.frames,mid=state.progress/100
+ const p=still?mid:ease((t-.45)/2.3)*mid+ease((t-3.4)/2.2)*(1-mid)-ease((t-6.3)/1.7)
+ function picture(img,offset=0){
+  const r=Math.min(w/img.width,h/img.height),W=r*img.width,H=r*img.height
+  if(g.globalAlpha===1){g.fillStyle='#102924';g.fillRect(offset,0,w,h)}
+  else{
+   const dx=(w-W)/2,dy=(h-H)/2
+   g.fillStyle='#102924';g.fillRect(0,0,w,dy);g.fillRect(0,h-dy,w,dy)
+   g.fillRect(0,dy,dx,H);g.fillRect(w-dx,dy,dx,H)
+  }
+  g.drawImage(img,offset+(w-W)/2,(h-H)/2,W,H)
+ }
+ picture(a)
+ const mode=state.effect
+ if(mode==='fade'){g.globalAlpha=p;picture(b);g.globalAlpha=1}
+ else if(mode==='slide'){g.fillStyle='#102924';g.fillRect(0,0,w,h);picture(a,w*p);picture(b,w*(p-1))}
+ else{
+  g.save();g.beginPath()
+  if(mode==='diagonal'){
+   const x=(w+h*.52)*p
+   g.moveTo(0,0);g.lineTo(x,0);g.lineTo(x-h*.52,h);g.lineTo(0,h)
+  }else if(mode==='slats'){
+   for(let i=0;i<8;i++)g.rect(0,i*h/8,w*ease(p*1.7-i*.1),Math.ceil(h/8))
+  }else g.rect(w*(1-p),0,w*p,h)
+  g.clip();picture(b);g.restore()
+  if(mode==='wipe'&&p>.001&&p<.999){
+   g.fillStyle='#fffc';g.fillRect(w*(1-p)-h*.002,0,h*.004,h)
+  }
+ }
+}
+
+const rows=[{"title":"Last Bowl","frames":["frames/bowl-a.webp","frames/bowl-b.webp"],"format":"square"},{"title":"Rooftop Wish","frames":["frames/wish-a.webp","frames/wish-b.webp"],"format":"wide"},{"title":"Whale Pass","frames":["frames/whale-a.webp","frames/whale-b.webp"],"format":"square"},{"title":"Snowbell Express","frames":["frames/train-a.webp","frames/train-b.webp"],"format":"square"},{"title":"Lotus Tide","frames":["frames/lotus-a.webp","frames/lotus-b.webp"],"format":"square"},{"title":"Koicha","frames":["frames/teapot-a.webp","frames/teapot-b.webp"],"format":"square"},{"title":"Moonhaul","frames":["frames/moon-a.webp","frames/moon-b.webp"],"format":"wide"},{"title":"Midnight Glass","frames":["frames/glass-a.webp","frames/glass-b.webp"],"format":"square"},{"title":"Berry Duet","frames":["frames/cake-a.webp","frames/cake-b.webp"],"format":"wide"},{"title":"Night Post","frames":["frames/mail-a.webp","frames/mail-b.webp"],"format":"square"},{"title":"Wishmill","frames":["frames/windmill-a.webp","frames/windmill-b.webp"],"format":"wide"},{"title":"Orbit Garden","frames":["frames/garden-a.webp","frames/garden-b.webp"],"format":"square"},{"title":"Opalwing","frames":["frames/wings-a.webp","frames/wings-b.webp"],"format":"square"},{"title":"Starpost","frames":["frames/harbor-a.webp","frames/harbor-b.webp"],"format":"square"},{"title":"Lanternwing","frames":["frames/owlclock-a.webp","frames/owlclock-b.webp"],"format":"wide"},{"title":"Alpine Mail","frames":["frames/alpine-a.webp","frames/alpine-b.webp"],"format":"wide"},{"title":"Snowbound Pegasus","frames":["frames/pegasus-a.webp","frames/pegasus-b.webp"],"format":"wide"},{"title":"Lunarium","frames":["frames/sea-a.webp","frames/sea-b.webp"],"format":"square"},{"title":"Sunpost","frames":["frames/balloon-a.webp","frames/balloon-b.webp"],"format":"square"},{"title":"Scarlet Strait","frames":["frames/strait-a.webp","frames/strait-b.webp"],"format":"wide"}]
+const $=k=>document.getElementById(k),scene=$('scene')
+rows.forEach((s,i)=>scene.add(new Option(s.title,i)))
+const own=new Option('Your photos','mine');own.disabled=true;scene.add(own)
+let images,state,animation,seq=0
+function display(){
+ cancelAnimationFrame(animation)
+ if(!images)return
+ state.progress=Number($('scrub').value)
+ state.effect=$('mode').value
+ render($('preview'),state,images,0,720,true)
+}
+async function show(item,files){
+ const id=++seq
+ const urls=files?files.map(f=>URL.createObjectURL(f)):item.frames
+ try{
+  const frames=await Promise.all(urls.map(async src=>{const img=new Image();img.src=src;await img.decode();return img}))
+  if(id!==seq)return
+  images={frames}
+  state={format:files?(frames.every(x=>x.width/x.height>1.35)?'wide':'square'):item.format}
+  $('status').textContent=files?'Local images loaded. Choose a scene to reset.':''
+  if(files)scene.value='mine'
+  display()
+ }catch{$('status').textContent='Cannot open this pair. Try two smaller pictures.'}
+ finally{if(files)urls.forEach(u=>URL.revokeObjectURL(u))}
+}
+scene.onchange=()=>show(rows[scene.value])
+$('scrub').oninput=$('mode').onchange=display
+$('mine').onchange=e=>{
+ const files=[...e.target.files];e.target.value=''
+ if(files.length!==2)return $('status').textContent='Choose two files together.'
+ show(null,files)
+}
+$('play').onclick=()=>{
+ if(!images)return
+ display()
+ const start=performance.now()
+ function tick(t){
+  if(t-start>=8000)return display()
+  render($('preview'),state,images,(t-start)/1000,720,false)
+  animation=requestAnimationFrame(tick)
+ }
+ animation=requestAnimationFrame(tick)
+}
+show(rows[0])
+</script></body></html>
