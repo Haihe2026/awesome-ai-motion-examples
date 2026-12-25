@@ -10,7 +10,7 @@ body{max-width:680px;margin:4vh auto;padding:0 15px;background:#faf8ef;color:#15
 <button id="play">Play 8s</button>
 <canvas id="preview" width="720" height="720"></canvas>
 <input id="scrub" aria-label="Progress" type="range" value="50">
-<p><label>Try two photos <input type="file" accept="image/png,image/jpeg,image/webp" multiple id="mine"></label></p>
+<p><label><span id="prompt">Choose two photos together or one at a time</span> <input type="file" accept="image/png,image/jpeg,image/webp" multiple id="mine"></label> <button hidden id="cancel">Cancel</button></p>
 <p id="status" role="status"></p>
 <a href="https://teruns.com/playground?utm_source=github&amp;utm_medium=offline">Open the online editor for export ↗</a>
 <script>
@@ -55,7 +55,14 @@ const rows=[{"title":"Last Bowl","frames":["frames/bowl-a.webp","frames/bowl-b.w
 const $=k=>document.getElementById(k),scene=$('scene')
 rows.forEach((s,i)=>scene.add(new Option(s.title,i)))
 const own=new Option('Your photos','mine');own.disabled=true;scene.add(own)
-let images,state,animation,seq=0
+let images,state,animation,seq=0,first=null
+function pending(photo){
+ first=photo
+ $('mine').multiple=!first
+ $('cancel').hidden=!first
+ $('prompt').textContent=first?'Choose the second photo':'Choose two photos together or one at a time'
+}
+$('cancel').onclick=()=>{seq++;pending(null);$('status').textContent='Selection canceled. Your preview is unchanged.'}
 function display(){
  cancelAnimationFrame(animation)
  if(!images)return
@@ -69,19 +76,33 @@ async function show(item,files){
  try{
   const frames=await Promise.all(urls.map(async src=>{const img=new Image();img.src=src;await img.decode();return img}))
   if(id!==seq)return
+  pending(null)
   images={frames}
   state={format:files?(frames.every(x=>x.width/x.height>1.35)?'wide':'square'):item.format}
   $('status').textContent=files?'Local images loaded. Choose a scene to reset.':''
   if(files)scene.value='mine'
   display()
- }catch{$('status').textContent='Cannot open this pair. Try two smaller pictures.'}
+ }catch{if(id===seq)$('status').textContent='Cannot open this pair. Try a different picture or start again.'}
  finally{if(files)urls.forEach(u=>URL.revokeObjectURL(u))}
 }
-scene.onchange=()=>show(rows[scene.value])
+scene.onchange=()=>{pending(null);show(rows[scene.value])}
 $('scrub').oninput=$('mode').onchange=display
-$('mine').onchange=e=>{
+$('mine').onchange=async e=>{
  const files=[...e.target.files];e.target.value=''
- if(files.length!==2)return $('status').textContent='Choose two files together.'
+ if(!files.length)return
+ if(files.length>2||files.some(f=>!['image/jpeg','image/png','image/webp'].includes(f.type)||f.size>24000000))return $('status').textContent='Choose one or two JPG, PNG or WebP photos, up to 24 MB each.'
+ if(files.length===1){
+  if(first)files.unshift(first)
+  else{
+   const id=++seq,img=new Image(),url=URL.createObjectURL(files[0])
+   try{
+    img.src=url;await img.decode()
+    if(id===seq){pending(files[0]);$('status').textContent='1 of 2 ready. Choose another photo to update the preview.'}
+   }catch{if(id===seq)$('status').textContent='Cannot open this photo. Try a different image.'}
+   finally{URL.revokeObjectURL(url)}
+   return
+  }
+ }
  show(null,files)
 }
 $('play').onclick=()=>{
