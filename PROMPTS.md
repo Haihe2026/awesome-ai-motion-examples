@@ -121,3 +121,45 @@ How high did the pilot climb? Follow a striped balloon over a hill town. Pull ba
 What’s beyond the sea arch? Frame a red sail through a coastal arch. Move beyond the rock and reveal the open horizon. Follow the red sail out of the shadow and look for the disappearing rock wall.
 
 [First frame](frames/strait-a.webp) · [Second frame](frames/strait-b.webp) · [Source](https://github.com/Haihe2026/worldflow-scarlet-strait)
+
+### [Last Gondola](https://teruns.com/playground/gondola?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=gondola)
+
+Which windows light up as car 07 crosses the valley? Send a red cable car across a snowy village as the sun sets behind the peaks. Start at the church tower. Follow the lights down the slope.
+
+[First frame](frames/gondola-a.webp) · [Second frame](frames/gondola-b.webp) · [Source](https://github.com/Haihe2026/stream-stvsr-last-gondola)
+
+### [Lantern Bay](https://teruns.com/playground/lantern-bay?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lantern-bay)
+
+How high does the whale lantern rise? Float a paper whale above a harbor at night. Keep the fishing boat low in the frame. Follow its tail past the moon and watch the glow spread across the bay.
+
+[First frame](frames/lantern-bay-a.webp) · [Second frame](frames/lantern-bay-b.webp) · [Source](https://github.com/Haihe2026/iris-360-lantern-bay)
+
+### [Porcelain Flight](https://teruns.com/playground/swallow?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=swallow)
+
+Where did the painted swallow land? Paint a swallow on a porcelain cup among oranges. Leave a gap in the pattern as the bird takes flight. Look between the blue flowers on the cup, then check the rim.
+
+[First frame](frames/swallow-a.webp) · [Second frame](frames/swallow-b.webp) · [Source](https://github.com/Haihe2026/h3-animatediff-porcelain-flight)
+
+### [Harbor Seven](https://teruns.com/playground/tug?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tug)
+
+Can you spot the number on the tugboat? Frame a clay tugboat against the cranes at sunset. Paint the hull red and the cabin blue. Check the funnel. Then look for the red hull reflected under the tires.
+
+[First frame](frames/tug-a.webp) · [Second frame](frames/tug-b.webp) · [Source](https://github.com/Haihe2026/direct3d-v3-albedo-harbor-seven)
+
+### [The Missing Seconds](https://teruns.com/playground/sand?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sand)
+
+How much time slipped away? Place an hourglass on a waterfront desk. Exchange the colors of the two chambers while keeping the skyline fixed. Switch to Dissolve. Keep the brass frame still and watch the golden sand.
+
+[First frame](frames/sand-a.webp) · [Second frame](frames/sand-b.webp) · [Source](https://github.com/Haihe2026/stateflow-eclipse-hourglass)
+
+### [Tiger Press](https://teruns.com/playground/tiger?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tiger)
+
+Can you spot the butterfly before the tiger does? Start with a two-color tiger print. Add the orange and black layers, then a single blue butterfly. Follow the ink across the eyes and down to the tip of the nose.
+
+[First frame](frames/tiger-a.webp) · [Second frame](frames/tiger-b.webp) · [Source](https://github.com/Haihe2026/ling-3-3-flash-tiger-press)
+
+### [The Last Leaf](https://teruns.com/playground/leaf?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=leaf)
+
+Did the wheels move when the color went on? Keep the truck and dog in the same position. Turn a grayscale road drawing into an autumn sunset. Drag the divider across the wheel hubs and the paws on the window ledge.
+
+[First frame](frames/leaf-a.webp) · [Second frame](frames/leaf-b.webp) · [Source](https://github.com/Haihe2026/pixrenderer-last-leaf)

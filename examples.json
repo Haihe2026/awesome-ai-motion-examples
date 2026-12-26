@@ -658,5 +658,236 @@
         "href": "https://teruns.com/playground/strait?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=strait"
       }
     ]
+  },
+  {
+    "id": "gondola",
+    "title": "Last Gondola",
+    "original": "https://github.com/Haihe2026/stream-stvsr-last-gondola",
+    "format": "wide",
+    "frames": [
+      "frames/gondola-a.webp",
+      "frames/gondola-b.webp"
+    ],
+    "prompt": "Send a red cable car across a snowy village as the sun sets behind the peaks. Start at the church tower. Follow the lights down the slope.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/gondola?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=gondola"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/gondola?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=gondola"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/gondola?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=gondola"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/gondola?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=gondola"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/gondola?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=gondola"
+      }
+    ]
+  },
+  {
+    "id": "lantern-bay",
+    "title": "Lantern Bay",
+    "original": "https://github.com/Haihe2026/iris-360-lantern-bay",
+    "format": "wide",
+    "frames": [
+      "frames/lantern-bay-a.webp",
+      "frames/lantern-bay-b.webp"
+    ],
+    "prompt": "Float a paper whale above a harbor at night. Keep the fishing boat low in the frame. Follow its tail past the moon and watch the glow spread across the bay.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/lantern-bay?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lantern-bay"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/lantern-bay?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lantern-bay"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/lantern-bay?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lantern-bay"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/lantern-bay?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lantern-bay"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/lantern-bay?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lantern-bay"
+      }
+    ]
+  },
+  {
+    "id": "swallow",
+    "title": "Porcelain Flight",
+    "original": "https://github.com/Haihe2026/h3-animatediff-porcelain-flight",
+    "format": "wide",
+    "frames": [
+      "frames/swallow-a.webp",
+      "frames/swallow-b.webp"
+    ],
+    "prompt": "Paint a swallow on a porcelain cup among oranges. Leave a gap in the pattern as the bird takes flight. Look between the blue flowers on the cup, then check the rim.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/swallow?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=swallow"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/swallow?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=swallow"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/swallow?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=swallow"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/swallow?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=swallow"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/swallow?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=swallow"
+      }
+    ]
+  },
+  {
+    "id": "tug",
+    "title": "Harbor Seven",
+    "original": "https://github.com/Haihe2026/direct3d-v3-albedo-harbor-seven",
+    "format": "wide",
+    "frames": [
+      "frames/tug-a.webp",
+      "frames/tug-b.webp"
+    ],
+    "prompt": "Frame a clay tugboat against the cranes at sunset. Paint the hull red and the cabin blue. Check the funnel. Then look for the red hull reflected under the tires.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/tug?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tug"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/tug?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tug"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/tug?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tug"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/tug?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tug"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/tug?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tug"
+      }
+    ]
+  },
+  {
+    "id": "sand",
+    "title": "The Missing Seconds",
+    "original": "https://github.com/Haihe2026/stateflow-eclipse-hourglass",
+    "format": "wide",
+    "frames": [
+      "frames/sand-a.webp",
+      "frames/sand-b.webp"
+    ],
+    "prompt": "Place an hourglass on a waterfront desk. Exchange the colors of the two chambers while keeping the skyline fixed. Switch to Dissolve. Keep the brass frame still and watch the golden sand.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/sand?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sand"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/sand?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sand"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/sand?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sand"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/sand?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sand"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/sand?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sand"
+      }
+    ]
+  },
+  {
+    "id": "tiger",
+    "title": "Tiger Press",
+    "original": "https://github.com/Haihe2026/ling-3-3-flash-tiger-press",
+    "format": "wide",
+    "frames": [
+      "frames/tiger-a.webp",
+      "frames/tiger-b.webp"
+    ],
+    "prompt": "Start with a two-color tiger print. Add the orange and black layers, then a single blue butterfly. Follow the ink across the eyes and down to the tip of the nose.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/tiger?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tiger"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/tiger?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tiger"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/tiger?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tiger"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/tiger?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tiger"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/tiger?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tiger"
+      }
+    ]
+  },
+  {
+    "id": "leaf",
+    "title": "The Last Leaf",
+    "original": "https://github.com/Haihe2026/pixrenderer-last-leaf",
+    "format": "wide",
+    "frames": [
+      "frames/leaf-a.webp",
+      "frames/leaf-b.webp"
+    ],
+    "prompt": "Keep the truck and dog in the same position. Turn a grayscale road drawing into an autumn sunset. Drag the divider across the wheel hubs and the paws on the window ledge.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/leaf?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=leaf"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/leaf?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=leaf"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/leaf?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=leaf"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/leaf?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=leaf"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/leaf?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=leaf"
+      }
+    ]
   }
 ]
