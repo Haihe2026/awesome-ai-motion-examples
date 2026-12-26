@@ -889,5 +889,38 @@
         "href": "https://teruns.com/playground/leaf?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=leaf"
       }
     ]
+  },
+  {
+    "id": "puff",
+    "title": "Pollen Puff",
+    "original": "https://github.com/Haihe2026/everworld-omni-pollen-puff",
+    "format": "wide",
+    "frames": [
+      "frames/puff-a.webp",
+      "frames/puff-b.webp"
+    ],
+    "prompt": "Follow a bumblebee down to a blush-pink flower. Let one sneeze leave a little gold moustache. Move the slider past the petals. Watch the golden pollen under the bee’s nose.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/puff?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=puff"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/puff?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=puff"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/puff?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=puff"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/puff?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=puff"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/puff?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=puff"
+      }
+    ]
   }
 ]

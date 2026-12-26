@@ -163,3 +163,9 @@ Can you spot the butterfly before the tiger does? Start with a two-color tiger p
 Did the wheels move when the color went on? Keep the truck and dog in the same position. Turn a grayscale road drawing into an autumn sunset. Drag the divider across the wheel hubs and the paws on the window ledge.
 
 [First frame](frames/leaf-a.webp) · [Second frame](frames/leaf-b.webp) · [Source](https://github.com/Haihe2026/pixrenderer-last-leaf)
+
+### [Pollen Puff](https://teruns.com/playground/puff?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=puff)
+
+Where did the bee get that moustache? Follow a bumblebee down to a blush-pink flower. Let one sneeze leave a little gold moustache. Move the slider past the petals. Watch the golden pollen under the bee’s nose.
+
+[First frame](frames/puff-a.webp) · [Second frame](frames/puff-b.webp) · [Source](https://github.com/Haihe2026/everworld-omni-pollen-puff)
