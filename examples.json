@@ -922,5 +922,71 @@
         "href": "https://teruns.com/playground/puff?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=puff"
       }
     ]
+  },
+  {
+    "id": "reef",
+    "title": "Reef Encounter",
+    "original": "https://github.com/Haihe2026/h3-vanish-turtle-reef",
+    "format": "wide",
+    "frames": [
+      "frames/reef-a.webp",
+      "frames/reef-b.webp"
+    ],
+    "prompt": "Keep the small reflection in the turtle’s eye as you clear the bubbles from its face and flipper. Slide across the eye. Try two photos through the same window, first wet, then dry.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/reef?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=reef"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/reef?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=reef"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/reef?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=reef"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/reef?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=reef"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/reef?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=reef"
+      }
+    ]
+  },
+  {
+    "id": "bicycle",
+    "title": "Through the Garden Gate",
+    "original": "https://github.com/Haihe2026/ideogram-46-schematic-garden-bicycle",
+    "format": "wide",
+    "frames": [
+      "frames/bicycle-a.webp",
+      "frames/bicycle-b.webp"
+    ],
+    "prompt": "Watch the wheel hub as the roses move aside. The cat and the basket should stay put. Reveal the spokes. Keep your phone still and take two photos, gate closed then open.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/bicycle?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=bicycle"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/bicycle?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=bicycle"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/bicycle?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=bicycle"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/bicycle?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=bicycle"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/bicycle?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=bicycle"
+      }
+    ]
   }
 ]

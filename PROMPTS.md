@@ -169,3 +169,15 @@ Did the wheels move when the color went on? Keep the truck and dog in the same p
 Where did the bee get that moustache? Follow a bumblebee down to a blush-pink flower. Let one sneeze leave a little gold moustache. Move the slider past the petals. Watch the golden pollen under the bee’s nose.
 
 [First frame](frames/puff-a.webp) · [Second frame](frames/puff-b.webp) · [Source](https://github.com/Haihe2026/everworld-omni-pollen-puff)
+
+### [Reef Encounter](https://teruns.com/playground/reef?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=reef)
+
+Can you clear the bubbles and keep the glint? Keep the small reflection in the turtle’s eye as you clear the bubbles from its face and flipper. Slide across the eye. Try two photos through the same window, first wet, then dry.
+
+[First frame](frames/reef-a.webp) · [Second frame](frames/reef-b.webp) · [Source](https://github.com/Haihe2026/h3-vanish-turtle-reef)
+
+### [Through the Garden Gate](https://teruns.com/playground/bicycle?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=bicycle)
+
+How much of the back wheel can you see? Watch the wheel hub as the roses move aside. The cat and the basket should stay put. Reveal the spokes. Keep your phone still and take two photos, gate closed then open.
+
+[First frame](frames/bicycle-a.webp) · [Second frame](frames/bicycle-b.webp) · [Source](https://github.com/Haihe2026/ideogram-46-schematic-garden-bicycle)
