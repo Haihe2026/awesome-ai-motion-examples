@@ -988,5 +988,170 @@
         "href": "https://teruns.com/playground/bicycle?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=bicycle"
       }
     ]
+  },
+  {
+    "id": "salt-run",
+    "title": "Salt Run",
+    "original": "https://github.com/Haihe2026/wvy-director-salt-run",
+    "format": "wide",
+    "frames": [
+      "frames/salt-run-a.webp",
+      "frames/salt-run-b.webp"
+    ],
+    "prompt": "Change the paint from amber to jade without shifting the sunset or the wheels. Cover a toy car door with colored paper for shot two. Check the wheel hubs as you drag.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/salt-run?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=salt-run"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/salt-run?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=salt-run"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/salt-run?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=salt-run"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/salt-run?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=salt-run"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/salt-run?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=salt-run"
+      }
+    ]
+  },
+  {
+    "id": "rainlight",
+    "title": "Rainlight",
+    "original": "https://github.com/Haihe2026/kling-45-rainlight",
+    "format": "wide",
+    "frames": [
+      "frames/rainlight-a.webp",
+      "frames/rainlight-b.webp"
+    ],
+    "prompt": "Follow the glint in the eyes as a firefly lands under a red umbrella. Keep the camera still. Move a small light from beside a toy to its nose for shot two.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/rainlight?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=rainlight"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/rainlight?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=rainlight"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/rainlight?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=rainlight"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/rainlight?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=rainlight"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/rainlight?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=rainlight"
+      }
+    ]
+  },
+  {
+    "id": "cuckoo",
+    "title": "Two O’Clock",
+    "original": "https://github.com/Haihe2026/nextgan2-two-oclock",
+    "format": "wide",
+    "frames": [
+      "frames/cuckoo-a.webp",
+      "frames/cuckoo-b.webp"
+    ],
+    "prompt": "Uncover the bird between the red doors while the clock hands stay at two. Hide a paper bird behind two folded cards. Take one photo closed and one open.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/cuckoo?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cuckoo"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/cuckoo?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cuckoo"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/cuckoo?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cuckoo"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/cuckoo?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cuckoo"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/cuckoo?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cuckoo"
+      }
+    ]
+  },
+  {
+    "id": "harbor-reply",
+    "title": "Harbor Reply",
+    "original": "https://github.com/Haihe2026/magi-2-harbor-reply",
+    "format": "wide",
+    "frames": [
+      "frames/harbor-reply-a.webp",
+      "frames/harbor-reply-b.webp"
+    ],
+    "prompt": "Compare the dark tower with its answering beam and look for gold on the waves. Photograph a glass of water twice. Switch on a side light and watch its reflection.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/harbor-reply?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=harbor-reply"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/harbor-reply?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=harbor-reply"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/harbor-reply?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=harbor-reply"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/harbor-reply?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=harbor-reply"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/harbor-reply?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=harbor-reply"
+      }
+    ]
+  },
+  {
+    "id": "deep-signal",
+    "title": "Deep Signal",
+    "original": "https://github.com/Haihe2026/gnm-v4-lite-deep-signal",
+    "format": "wide",
+    "frames": [
+      "frames/deep-signal-a.webp",
+      "frames/deep-signal-b.webp"
+    ],
+    "prompt": "Find the small change in the lamp angle that brings the bright spot onto the jellyfish. Point a flashlight below a paper shape, then at its center. Keep the camera in place.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/deep-signal?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=deep-signal"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/deep-signal?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=deep-signal"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/deep-signal?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=deep-signal"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/deep-signal?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=deep-signal"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/deep-signal?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=deep-signal"
+      }
+    ]
   }
 ]

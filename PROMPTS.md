@@ -181,3 +181,33 @@ Can you clear the bubbles and keep the glint? Keep the small reflection in the t
 How much of the back wheel can you see? Watch the wheel hub as the roses move aside. The cat and the basket should stay put. Reveal the spokes. Keep your phone still and take two photos, gate closed then open.
 
 [First frame](frames/bicycle-a.webp) · [Second frame](frames/bicycle-b.webp) · [Source](https://github.com/Haihe2026/ideogram-46-schematic-garden-bicycle)
+
+### [Salt Run](https://teruns.com/playground/salt-run?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=salt-run)
+
+Can you change the paint without moving the wheels? Change the paint from amber to jade without shifting the sunset or the wheels. Cover a toy car door with colored paper for shot two. Check the wheel hubs as you drag.
+
+[First frame](frames/salt-run-a.webp) · [Second frame](frames/salt-run-b.webp) · [Source](https://github.com/Haihe2026/wvy-director-salt-run)
+
+### [Rainlight](https://teruns.com/playground/rainlight?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=rainlight)
+
+Where does the little red panda look? Follow the glint in the eyes as a firefly lands under a red umbrella. Keep the camera still. Move a small light from beside a toy to its nose for shot two.
+
+[First frame](frames/rainlight-a.webp) · [Second frame](frames/rainlight-b.webp) · [Source](https://github.com/Haihe2026/kling-45-rainlight)
+
+### [Two O’Clock](https://teruns.com/playground/cuckoo?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cuckoo)
+
+What comes out when the clock strikes two? Uncover the bird between the red doors while the clock hands stay at two. Hide a paper bird behind two folded cards. Take one photo closed and one open.
+
+[First frame](frames/cuckoo-a.webp) · [Second frame](frames/cuckoo-b.webp) · [Source](https://github.com/Haihe2026/nextgan2-two-oclock)
+
+### [Harbor Reply](https://teruns.com/playground/harbor-reply?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=harbor-reply)
+
+Can you see the reply in the water? Compare the dark tower with its answering beam and look for gold on the waves. Photograph a glass of water twice. Switch on a side light and watch its reflection.
+
+[First frame](frames/harbor-reply-a.webp) · [Second frame](frames/harbor-reply-b.webp) · [Source](https://github.com/Haihe2026/magi-2-harbor-reply)
+
+### [Deep Signal](https://teruns.com/playground/deep-signal?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=deep-signal)
+
+Can you aim the beam at the glowing bell? Find the small change in the lamp angle that brings the bright spot onto the jellyfish. Point a flashlight below a paper shape, then at its center. Keep the camera in place.
+
+[First frame](frames/deep-signal-a.webp) · [Second frame](frames/deep-signal-b.webp) · [Source](https://github.com/Haihe2026/gnm-v4-lite-deep-signal)
