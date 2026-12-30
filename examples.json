@@ -1153,5 +1153,137 @@
         "href": "https://teruns.com/playground/deep-signal?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=deep-signal"
       }
     ]
+  },
+  {
+    "id": "tide-library",
+    "title": "Tide Library",
+    "original": "https://github.com/Haihe2026/mundus-dev-tide-library",
+    "format": "wide",
+    "frames": [
+      "frames/tide-library-a.webp",
+      "frames/tide-library-b.webp"
+    ],
+    "prompt": "Look past the right bookcase to see how moving closer reveals a second manta ray. Try Push. Photograph a room from the door, then from the desk. Keep one lamp in both shots.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/tide-library?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tide-library"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/tide-library?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tide-library"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/tide-library?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tide-library"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/tide-library?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tide-library"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/tide-library?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tide-library"
+      }
+    ]
+  },
+  {
+    "id": "ember-vale",
+    "title": "Ember Vale",
+    "original": "https://github.com/Haihe2026/worldbind-ember-vale",
+    "format": "wide",
+    "frames": [
+      "frames/ember-vale-a.webp",
+      "frames/ember-vale-b.webp"
+    ],
+    "prompt": "Keep the ridge and the basket aligned as the burner lights the fabric from below. Line up the star. Try two shots of a paper lantern with its light off and on.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/ember-vale?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=ember-vale"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/ember-vale?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=ember-vale"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/ember-vale?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=ember-vale"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/ember-vale?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=ember-vale"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/ember-vale?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=ember-vale"
+      }
+    ]
+  },
+  {
+    "id": "saltwind-crossing",
+    "title": "Saltwind Crossing",
+    "original": "https://github.com/Haihe2026/refrain-saltwind-crossing",
+    "format": "wide",
+    "frames": [
+      "frames/saltwind-crossing-a.webp",
+      "frames/saltwind-crossing-b.webp"
+    ],
+    "prompt": "Follow the hat and the headphones as two friends trade places against the same sunset. Drag all the way to each side. Swap two toys between shots without moving the camera.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/saltwind-crossing?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=saltwind-crossing"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/saltwind-crossing?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=saltwind-crossing"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/saltwind-crossing?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=saltwind-crossing"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/saltwind-crossing?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=saltwind-crossing"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/saltwind-crossing?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=saltwind-crossing"
+      }
+    ]
+  },
+  {
+    "id": "midnight-radio",
+    "title": "Midnight Radio",
+    "original": "https://github.com/Haihe2026/duo-1-2-midnight-radio",
+    "format": "wide",
+    "frames": [
+      "frames/midnight-radio-a.webp",
+      "frames/midnight-radio-b.webp"
+    ],
+    "prompt": "Compare the two reactions at the same instant. The firefly stays put while the owl turns to listen. Watch the beak and the meter. Tilt a paper puppet toward a fixed microphone for the second shot.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/midnight-radio?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=midnight-radio"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/midnight-radio?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=midnight-radio"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/midnight-radio?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=midnight-radio"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/midnight-radio?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=midnight-radio"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/midnight-radio?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=midnight-radio"
+      }
+    ]
   }
 ]

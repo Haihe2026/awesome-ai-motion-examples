@@ -211,3 +211,27 @@ Can you see the reply in the water? Compare the dark tower with its answering be
 Can you aim the beam at the glowing bell? Find the small change in the lamp angle that brings the bright spot onto the jellyfish. Point a flashlight below a paper shape, then at its center. Keep the camera in place.
 
 [First frame](frames/deep-signal-a.webp) · [Second frame](frames/deep-signal-b.webp) · [Source](https://github.com/Haihe2026/gnm-v4-lite-deep-signal)
+
+### [Tide Library](https://teruns.com/playground/tide-library?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=tide-library)
+
+Where was the second manta ray hiding? Look past the right bookcase to see how moving closer reveals a second manta ray. Try Push. Photograph a room from the door, then from the desk. Keep one lamp in both shots.
+
+[First frame](frames/tide-library-a.webp) · [Second frame](frames/tide-library-b.webp) · [Source](https://github.com/Haihe2026/mundus-dev-tide-library)
+
+### [Ember Vale](https://teruns.com/playground/ember-vale?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=ember-vale)
+
+What lights up the star on the balloon? Keep the ridge and the basket aligned as the burner lights the fabric from below. Line up the star. Try two shots of a paper lantern with its light off and on.
+
+[First frame](frames/ember-vale-a.webp) · [Second frame](frames/ember-vale-b.webp) · [Source](https://github.com/Haihe2026/worldbind-ember-vale)
+
+### [Saltwind Crossing](https://teruns.com/playground/saltwind-crossing?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=saltwind-crossing)
+
+Can you follow the white flower across the pier? Follow the hat and the headphones as two friends trade places against the same sunset. Drag all the way to each side. Swap two toys between shots without moving the camera.
+
+[First frame](frames/saltwind-crossing-a.webp) · [Second frame](frames/saltwind-crossing-b.webp) · [Source](https://github.com/Haihe2026/refrain-saltwind-crossing)
+
+### [Midnight Radio](https://teruns.com/playground/midnight-radio?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=midnight-radio)
+
+How can you tell the owl stopped talking? Compare the two reactions at the same instant. The firefly stays put while the owl turns to listen. Watch the beak and the meter. Tilt a paper puppet toward a fixed microphone for the second shot.
+
+[First frame](frames/midnight-radio-a.webp) · [Second frame](frames/midnight-radio-b.webp) · [Source](https://github.com/Haihe2026/duo-1-2-midnight-radio)
