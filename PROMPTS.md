@@ -235,3 +235,45 @@ Can you follow the white flower across the pier? Follow the hat and the headphon
 How can you tell the owl stopped talking? Compare the two reactions at the same instant. The firefly stays put while the owl turns to listen. Watch the beak and the meter. Tilt a paper puppet toward a fixed microphone for the second shot.
 
 [First frame](frames/midnight-radio-a.webp) · [Second frame](frames/midnight-radio-b.webp) · [Source](https://github.com/Haihe2026/duo-1-2-midnight-radio)
+
+### [Swallow Tea](https://teruns.com/playground/swallow-tea?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=swallow-tea)
+
+Can you match the birds on the cup and the pot? Reveal two swallows without shifting the rim of the pot. Keep the spout still. Draw a motif on a copy of a photo and compare it with the original.
+
+[First frame](frames/swallow-tea-a.webp) · [Second frame](frames/swallow-tea-b.webp) · [Source](https://github.com/Haihe2026/qwen-image-35-swallow-tea)
+
+### [Snowpost](https://teruns.com/playground/snowpost?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=snowpost)
+
+Can you spot the same parcel in both shots? Follow the envelope from the biplane to the cabin door. Try Push. Put a bright sticker on a box. Photograph it at the start and end of its trip.
+
+[First frame](frames/snowpost-a.webp) · [Second frame](frames/snowpost-b.webp) · [Source](https://github.com/Haihe2026/magi-25-snowpost)
+
+### [A Flash of Blue](https://teruns.com/playground/kingfisher?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=kingfisher)
+
+Where did the silver fish go? Find the minnow beside the long beak on the return trip. Keep the camera still and move a small object closer. Use a branch or a shelf to check alignment.
+
+[First frame](frames/kingfisher-a.webp) · [Second frame](frames/kingfisher-b.webp) · [Source](https://github.com/Haihe2026/llada-3-air-kingfisher)
+
+### [Last Ferry](https://teruns.com/playground/last-ferry?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=last-ferry)
+
+Can you read the sign after dark? Look for the dots above the letters as the ferry crosses the water. Try Dissolve. Photograph a handwritten card before and after switching on a lamp. Align the letters.
+
+[First frame](frames/last-ferry-a.webp) · [Second frame](frames/last-ferry-b.webp) · [Source](https://github.com/Haihe2026/ebruli-26-last-ferry)
+
+### [Summit Stitch](https://teruns.com/playground/summit-stitch?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=summit-stitch)
+
+Can you put the view on the pocket? Match the gondola on the stitched patch to the one outside the window. Prop up your phone. Photograph a bag, add a patch and shoot again. Keep the buckle still.
+
+[First frame](frames/summit-stitch-a.webp) · [Second frame](frames/summit-stitch-b.webp) · [Source](https://github.com/Haihe2026/dreamlite2-summit-stitch)
+
+### [Midnight Regatta](https://teruns.com/playground/midnight-regatta?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=midnight-regatta)
+
+Which racer passes the lighthouse first? Watch the bow of boat seven catch up with the red airship. Drag from edge to edge. Move two toys past a fixed marker and let the slower one take the lead.
+
+[First frame](frames/midnight-regatta-a.webp) · [Second frame](frames/midnight-regatta-b.webp) · [Source](https://github.com/Haihe2026/multics-four-step-midnight-regatta)
+
+### [A Cup of Sunshine](https://teruns.com/playground/cup-of-sunshine?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cup-of-sunshine)
+
+Can a desk lamp change the weather? Turn a rainy windowsill into a sunny landing place for a blue butterfly. Try Dissolve. Shoot a cup by a window, then add a warm light and a paper butterfly. Line up the handle.
+
+[First frame](frames/cup-of-sunshine-a.webp) · [Second frame](frames/cup-of-sunshine-b.webp) · [Source](https://github.com/Haihe2026/gwm-elysium-v1-cup-of-sunshine)

@@ -1285,5 +1285,236 @@
         "href": "https://teruns.com/playground/midnight-radio?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=midnight-radio"
       }
     ]
+  },
+  {
+    "id": "swallow-tea",
+    "title": "Swallow Tea",
+    "original": "https://github.com/Haihe2026/qwen-image-35-swallow-tea",
+    "format": "wide",
+    "frames": [
+      "frames/swallow-tea-a.webp",
+      "frames/swallow-tea-b.webp"
+    ],
+    "prompt": "Reveal two swallows without shifting the rim of the pot. Keep the spout still. Draw a motif on a copy of a photo and compare it with the original.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/swallow-tea?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=swallow-tea"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/swallow-tea?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=swallow-tea"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/swallow-tea?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=swallow-tea"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/swallow-tea?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=swallow-tea"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/swallow-tea?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=swallow-tea"
+      }
+    ]
+  },
+  {
+    "id": "snowpost",
+    "title": "Snowpost",
+    "original": "https://github.com/Haihe2026/magi-25-snowpost",
+    "format": "wide",
+    "frames": [
+      "frames/snowpost-a.webp",
+      "frames/snowpost-b.webp"
+    ],
+    "prompt": "Follow the envelope from the biplane to the cabin door. Try Push. Put a bright sticker on a box. Photograph it at the start and end of its trip.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/snowpost?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=snowpost"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/snowpost?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=snowpost"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/snowpost?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=snowpost"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/snowpost?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=snowpost"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/snowpost?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=snowpost"
+      }
+    ]
+  },
+  {
+    "id": "kingfisher",
+    "title": "A Flash of Blue",
+    "original": "https://github.com/Haihe2026/llada-3-air-kingfisher",
+    "format": "wide",
+    "frames": [
+      "frames/kingfisher-a.webp",
+      "frames/kingfisher-b.webp"
+    ],
+    "prompt": "Find the minnow beside the long beak on the return trip. Keep the camera still and move a small object closer. Use a branch or a shelf to check alignment.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/kingfisher?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=kingfisher"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/kingfisher?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=kingfisher"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/kingfisher?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=kingfisher"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/kingfisher?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=kingfisher"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/kingfisher?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=kingfisher"
+      }
+    ]
+  },
+  {
+    "id": "last-ferry",
+    "title": "Last Ferry",
+    "original": "https://github.com/Haihe2026/ebruli-26-last-ferry",
+    "format": "wide",
+    "frames": [
+      "frames/last-ferry-a.webp",
+      "frames/last-ferry-b.webp"
+    ],
+    "prompt": "Look for the dots above the letters as the ferry crosses the water. Try Dissolve. Photograph a handwritten card before and after switching on a lamp. Align the letters.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/last-ferry?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=last-ferry"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/last-ferry?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=last-ferry"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/last-ferry?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=last-ferry"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/last-ferry?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=last-ferry"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/last-ferry?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=last-ferry"
+      }
+    ]
+  },
+  {
+    "id": "summit-stitch",
+    "title": "Summit Stitch",
+    "original": "https://github.com/Haihe2026/dreamlite2-summit-stitch",
+    "format": "wide",
+    "frames": [
+      "frames/summit-stitch-a.webp",
+      "frames/summit-stitch-b.webp"
+    ],
+    "prompt": "Match the gondola on the stitched patch to the one outside the window. Prop up your phone. Photograph a bag, add a patch and shoot again. Keep the buckle still.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/summit-stitch?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=summit-stitch"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/summit-stitch?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=summit-stitch"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/summit-stitch?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=summit-stitch"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/summit-stitch?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=summit-stitch"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/summit-stitch?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=summit-stitch"
+      }
+    ]
+  },
+  {
+    "id": "midnight-regatta",
+    "title": "Midnight Regatta",
+    "original": "https://github.com/Haihe2026/multics-four-step-midnight-regatta",
+    "format": "wide",
+    "frames": [
+      "frames/midnight-regatta-a.webp",
+      "frames/midnight-regatta-b.webp"
+    ],
+    "prompt": "Watch the bow of boat seven catch up with the red airship. Drag from edge to edge. Move two toys past a fixed marker and let the slower one take the lead.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/midnight-regatta?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=midnight-regatta"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/midnight-regatta?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=midnight-regatta"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/midnight-regatta?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=midnight-regatta"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/midnight-regatta?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=midnight-regatta"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/midnight-regatta?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=midnight-regatta"
+      }
+    ]
+  },
+  {
+    "id": "cup-of-sunshine",
+    "title": "A Cup of Sunshine",
+    "original": "https://github.com/Haihe2026/gwm-elysium-v1-cup-of-sunshine",
+    "format": "wide",
+    "frames": [
+      "frames/cup-of-sunshine-a.webp",
+      "frames/cup-of-sunshine-b.webp"
+    ],
+    "prompt": "Turn a rainy windowsill into a sunny landing place for a blue butterfly. Try Dissolve. Shoot a cup by a window, then add a warm light and a paper butterfly. Line up the handle.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/cup-of-sunshine?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cup-of-sunshine"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/cup-of-sunshine?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cup-of-sunshine"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/cup-of-sunshine?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cup-of-sunshine"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/cup-of-sunshine?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cup-of-sunshine"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/cup-of-sunshine?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cup-of-sunshine"
+      }
+    ]
   }
 ]
