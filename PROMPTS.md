@@ -277,3 +277,57 @@ Which racer passes the lighthouse first? Watch the bow of boat seven catch up wi
 Can a desk lamp change the weather? Turn a rainy windowsill into a sunny landing place for a blue butterfly. Try Dissolve. Shoot a cup by a window, then add a warm light and a paper butterfly. Line up the handle.
 
 [First frame](frames/cup-of-sunshine-a.webp) · [Second frame](frames/cup-of-sunshine-b.webp) · [Source](https://github.com/Haihe2026/gwm-elysium-v1-cup-of-sunshine)
+
+### [Lantern Post](https://teruns.com/playground/lantern-post?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lantern-post)
+
+Can one boat light up the pier? Anchor a paper boat under the lights. Change the glow without shifting the windows. Try Dissolve. Frame a paper boat below a string of lights. Take a second shot with the lights on.
+
+[First frame](frames/lantern-post-a.webp) · [Second frame](frames/lantern-post-b.webp) · [Source](https://github.com/Haihe2026/lastkv-h3-lantern-post)
+
+### [Sundae Square](https://teruns.com/playground/sundae-square?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sundae-square)
+
+When does an ice cream cone become a bear? Put ears and a cherry on a scoop. Keep the rim of the glass in the same spot. Slide across the scoop. Keep the cup still and add two paper ears and a cherry.
+
+[First frame](frames/sundae-square-a.webp) · [Second frame](frames/sundae-square-b.webp) · [Source](https://github.com/Haihe2026/kiln-01-sundae-square)
+
+### [Firefly FM](https://teruns.com/playground/firefly-fm?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=firefly-fm)
+
+Can a single spark make the host smile? Draw a radio host with eyes open. Close the eyes and let a firefly land on the nose. Try Dissolve. Duplicate a portrait, close the eyes and put a tiny golden light on the nose.
+
+[First frame](frames/firefly-fm-a.webp) · [Second frame](frames/firefly-fm-b.webp) · [Source](https://github.com/Haihe2026/pocket-avatar-firefly-fm)
+
+### [Poppy Clock](https://teruns.com/playground/poppy?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=poppy)
+
+Which parts of the clock catch the light? Compare a clay flower clock with its enamel finish. Match the hands and petals. Try Diagonal. Color a copy of a clock drawing. Keep the hands and petals in place.
+
+[First frame](frames/poppy-a.webp) · [Second frame](frames/poppy-b.webp) · [Source](https://github.com/Haihe2026/kandinsky3d-poppy-clock)
+
+### [Rooftop Dash](https://teruns.com/playground/dash?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=dash)
+
+How fast can a still cat look? Make a wide shot feel faster with a tight crop and a few lines behind the runner. Try Push. Crop closer on a jumping toy and add speed lines behind it. Watch the space ahead.
+
+[First frame](frames/dash-a.webp) · [Second frame](frames/dash-b.webp) · [Source](https://github.com/Haihe2026/genkai-rooftop-dash)
+
+### [Moon Gate](https://teruns.com/playground/moongate?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=moongate)
+
+Did the fish turn or did the camera move? Move around a toy fish. Keep the fish still and compare the gate behind it. Try Dissolve. Photograph a toy fish from two angles. Keep the eye the same size and watch the gate.
+
+[First frame](frames/moongate-a.webp) · [Second frame](frames/moongate-b.webp) · [Source](https://github.com/Haihe2026/spacetimer-moon-gate)
+
+### [Room for Two](https://teruns.com/playground/shelter?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=shelter)
+
+Who fits under the umbrella now? Move an umbrella over a second friend. Leave the distant window in place. Slide past the bird. Move a paper umbrella between two toys and keep the window behind them still.
+
+[First frame](frames/shelter-a.webp) · [Second frame](frames/shelter-b.webp) · [Source](https://github.com/Haihe2026/sketchinbetween-room-for-two)
+
+### [Velvet Wings](https://teruns.com/playground/velvet?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=velvet)
+
+Can a butterfly fly off a ticket? Place a paper butterfly on a ticket and then on a palm. Match its wing markings. Try Dissolve. Photograph a paper butterfly on a ticket, then on your palm. Align the desk edge.
+
+[First frame](frames/velvet-a.webp) · [Second frame](frames/velvet-b.webp) · [Source](https://github.com/Haihe2026/cinelong-velvet-wings)
+
+### [Pip’s Puddle](https://teruns.com/playground/puddle?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=puddle)
+
+Where will the star land? Change a pond from dusk to night and land a star on the toe of a floating boot. Try Dissolve. Photograph a toy boot, then put a paper star on its toe and cool the background light.
+
+[First frame](frames/puddle-a.webp) · [Second frame](frames/puddle-b.webp) · [Source](https://github.com/Haihe2026/tiny-image-pips-puddle)

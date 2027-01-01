@@ -1516,5 +1516,302 @@
         "href": "https://teruns.com/playground/cup-of-sunshine?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=cup-of-sunshine"
       }
     ]
+  },
+  {
+    "id": "lantern-post",
+    "title": "Lantern Post",
+    "original": "https://github.com/Haihe2026/lastkv-h3-lantern-post",
+    "format": "wide",
+    "frames": [
+      "frames/lantern-post-a.webp",
+      "frames/lantern-post-b.webp"
+    ],
+    "prompt": "Anchor a paper boat under the lights. Change the glow without shifting the windows. Try Dissolve. Frame a paper boat below a string of lights. Take a second shot with the lights on.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/lantern-post?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lantern-post"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/lantern-post?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lantern-post"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/lantern-post?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lantern-post"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/lantern-post?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lantern-post"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/lantern-post?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=lantern-post"
+      }
+    ]
+  },
+  {
+    "id": "sundae-square",
+    "title": "Sundae Square",
+    "original": "https://github.com/Haihe2026/kiln-01-sundae-square",
+    "format": "wide",
+    "frames": [
+      "frames/sundae-square-a.webp",
+      "frames/sundae-square-b.webp"
+    ],
+    "prompt": "Put ears and a cherry on a scoop. Keep the rim of the glass in the same spot. Slide across the scoop. Keep the cup still and add two paper ears and a cherry.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/sundae-square?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sundae-square"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/sundae-square?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sundae-square"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/sundae-square?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sundae-square"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/sundae-square?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sundae-square"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/sundae-square?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=sundae-square"
+      }
+    ]
+  },
+  {
+    "id": "firefly-fm",
+    "title": "Firefly FM",
+    "original": "https://github.com/Haihe2026/pocket-avatar-firefly-fm",
+    "format": "wide",
+    "frames": [
+      "frames/firefly-fm-a.webp",
+      "frames/firefly-fm-b.webp"
+    ],
+    "prompt": "Draw a radio host with eyes open. Close the eyes and let a firefly land on the nose. Try Dissolve. Duplicate a portrait, close the eyes and put a tiny golden light on the nose.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/firefly-fm?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=firefly-fm"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/firefly-fm?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=firefly-fm"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/firefly-fm?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=firefly-fm"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/firefly-fm?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=firefly-fm"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/firefly-fm?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=firefly-fm"
+      }
+    ]
+  },
+  {
+    "id": "poppy",
+    "title": "Poppy Clock",
+    "original": "https://github.com/Haihe2026/kandinsky3d-poppy-clock",
+    "format": "wide",
+    "frames": [
+      "frames/poppy-a.webp",
+      "frames/poppy-b.webp"
+    ],
+    "prompt": "Compare a clay flower clock with its enamel finish. Match the hands and petals. Try Diagonal. Color a copy of a clock drawing. Keep the hands and petals in place.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/poppy?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=poppy"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/poppy?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=poppy"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/poppy?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=poppy"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/poppy?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=poppy"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/poppy?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=poppy"
+      }
+    ]
+  },
+  {
+    "id": "dash",
+    "title": "Rooftop Dash",
+    "original": "https://github.com/Haihe2026/genkai-rooftop-dash",
+    "format": "wide",
+    "frames": [
+      "frames/dash-a.webp",
+      "frames/dash-b.webp"
+    ],
+    "prompt": "Make a wide shot feel faster with a tight crop and a few lines behind the runner. Try Push. Crop closer on a jumping toy and add speed lines behind it. Watch the space ahead.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/dash?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=dash"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/dash?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=dash"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/dash?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=dash"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/dash?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=dash"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/dash?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=dash"
+      }
+    ]
+  },
+  {
+    "id": "moongate",
+    "title": "Moon Gate",
+    "original": "https://github.com/Haihe2026/spacetimer-moon-gate",
+    "format": "wide",
+    "frames": [
+      "frames/moongate-a.webp",
+      "frames/moongate-b.webp"
+    ],
+    "prompt": "Move around a toy fish. Keep the fish still and compare the gate behind it. Try Dissolve. Photograph a toy fish from two angles. Keep the eye the same size and watch the gate.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/moongate?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=moongate"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/moongate?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=moongate"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/moongate?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=moongate"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/moongate?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=moongate"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/moongate?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=moongate"
+      }
+    ]
+  },
+  {
+    "id": "shelter",
+    "title": "Room for Two",
+    "original": "https://github.com/Haihe2026/sketchinbetween-room-for-two",
+    "format": "wide",
+    "frames": [
+      "frames/shelter-a.webp",
+      "frames/shelter-b.webp"
+    ],
+    "prompt": "Move an umbrella over a second friend. Leave the distant window in place. Slide past the bird. Move a paper umbrella between two toys and keep the window behind them still.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/shelter?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=shelter"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/shelter?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=shelter"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/shelter?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=shelter"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/shelter?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=shelter"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/shelter?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=shelter"
+      }
+    ]
+  },
+  {
+    "id": "velvet",
+    "title": "Velvet Wings",
+    "original": "https://github.com/Haihe2026/cinelong-velvet-wings",
+    "format": "wide",
+    "frames": [
+      "frames/velvet-a.webp",
+      "frames/velvet-b.webp"
+    ],
+    "prompt": "Place a paper butterfly on a ticket and then on a palm. Match its wing markings. Try Dissolve. Photograph a paper butterfly on a ticket, then on your palm. Align the desk edge.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/velvet?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=velvet"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/velvet?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=velvet"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/velvet?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=velvet"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/velvet?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=velvet"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/velvet?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=velvet"
+      }
+    ]
+  },
+  {
+    "id": "puddle",
+    "title": "Pip’s Puddle",
+    "original": "https://github.com/Haihe2026/tiny-image-pips-puddle",
+    "format": "square",
+    "frames": [
+      "frames/puddle-a.webp",
+      "frames/puddle-b.webp"
+    ],
+    "prompt": "Change a pond from dusk to night and land a star on the toe of a floating boot. Try Dissolve. Photograph a toy boot, then put a paper star on its toe and cool the background light.",
+    "links": [
+      {
+        "transition": "wipe",
+        "href": "https://teruns.com/playground/puddle?effect=wipe&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=puddle"
+      },
+      {
+        "transition": "fade",
+        "href": "https://teruns.com/playground/puddle?effect=fade&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=puddle"
+      },
+      {
+        "transition": "slide",
+        "href": "https://teruns.com/playground/puddle?effect=slide&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=puddle"
+      },
+      {
+        "transition": "slats",
+        "href": "https://teruns.com/playground/puddle?effect=slats&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=puddle"
+      },
+      {
+        "transition": "diagonal",
+        "href": "https://teruns.com/playground/puddle?effect=diagonal&utm_source=github&utm_medium=flagship&utm_campaign=before-after-studio&utm_content=puddle"
+      }
+    ]
   }
 ]
